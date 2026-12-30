@@ -1,0 +1,62 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Sample rows standing in for athlete_events.csv, so this bundle is self-contained.
+5             Same columns as the CSV; replaces the PROC IMPORT step below. */
+6          libname mysaslib '.';
+NOTE: Libref MYSASLIB was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_d560ce015d824d079351fb89c54d382c
+7          DATA MYSASLIB.ATHLETE_EVENTS;
+8          	INFILE DATALINES DLM='|' DSD TRUNCOVER;
+9          	INPUT ID :8. Name :$30. Sex :$1. Age :8. Height :8. Weight :8. Team :$20. NOC :$3.
+10         	      Games :$15. Year :8. Season :$6. City :$15. Sport :$20. Event :$40. Medal :$6.;
+11         DATALINES;
+36         ;
+37         RUN;
+
+NOTE: The data set MYSASLIB.ATHLETE_EVENTS has 24 observations and 15 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+38
+39         /* CALCULATING THE MEANS USING THE PROC MEANS CODE
+40         */
+41         PROC MEANS DATA = MYSASLIB.ATHLETE_EVENTS;
+42         	* SET TITLE FOR THE OUTPUT RESULTS;
+43         	TITLE 'MEANS ON ALL THE VARIABLES';
+44         RUN;
+NOTE: There were 24 observations read from the data set MYSASLIB.ATHLETE_EVENTS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45
+46         /* CALCULATING THE FREQUENCY ON VARIOUS VARIABLES
+47          USING THE FREQUENCY PROCEDURE
+48         */
+49         PROC FREQ DATA = MYSASLIB.ATHLETE_EVENTS ORDER = FREQ;
+50         	TABLES SEX YEAR SPORT MEDAL;
+51         	TITLE "Frequency Procedure on Sex, Year, Sport and Medals won";
+52         RUN;
+NOTE: There were 24 observations read from the data set MYSASLIB.ATHLETE_EVENTS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53
+54         PROC FREQ DATA = MYSASLIB.ATHLETE_EVENTS ORDER = FREQ;
+55         	TABLES TEAM;
+56         	TITLE "Frequency Procedure on Team from which the Athletes are participating";
+57         RUN;
+NOTE: There were 24 observations read from the data set MYSASLIB.ATHLETE_EVENTS.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

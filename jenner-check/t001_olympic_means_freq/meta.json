@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_olympic_means_freq",
+  "source_file": "Athlete_Events_Analysis_Capstone Project.sas",
+  "source_blob_sha": "d55684ddc77409ee663c07589386019d05c03762",
+  "source_commit": "e6aaedb7f0f581031e42851ba9fb7d2f0a9d3cd6",
+  "notes": "PROC MEANS and both PROC FREQ steps copied verbatim; PROC IMPORT of athlete_events.csv replaced by a 24-row inline sample with the same columns."
+}
