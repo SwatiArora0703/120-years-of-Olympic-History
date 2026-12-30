@@ -1,0 +1,88 @@
+                                               MEANS ON ALL THE VARIABLES       08:08 Wednesday, December 30, 2026     1
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     ID          24      12.5000000       7.0710678       1.0000000      24.0000000
+                     Age         24      26.0833333       4.2724259      18.0000000      34.0000000
+                     Height      19     175.8421053       8.6298137     159.0000000     188.0000000
+                     Weight      16      74.8125000      11.0963583      55.5000000      96.0000000
+                     Year        24         1974.33      35.1675081         1900.00         2014.00
+                     ------------------------------------------------------------------------------
+
+
+                                 Frequency Procedure on Sex, Year, Sport and Medals won                                2
+                                                                                08:08 Wednesday, December 30, 2026
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                                Sex    Frequency     Percent     Frequency      Percent
+                                --------------------------------------------------------
+                                M            17       70.83            17        70.83
+                                F             7       29.17            24       100.00
+
+                                                                Cumulative    Cumulative
+                               Year    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                               1992           5       20.83             5        20.83
+                               1920           2        8.33             7        29.17
+                               1948           2        8.33             9        37.50
+                               1994           2        8.33            11        45.83
+                               1900           1        4.17            12        50.00
+                               1912           1        4.17            13        54.17
+                               1932           1        4.17            14        58.33
+                               1952           1        4.17            15        62.50
+                               1980           1        4.17            16        66.67
+                               1988           1        4.17            17        70.83
+                               1996           1        4.17            18        75.00
+                               2000           1        4.17            19        79.17
+                               2002           1        4.17            20        83.33
+                               2004           1        4.17            21        87.50
+                               2008           1        4.17            22        91.67
+                               2012           1        4.17            23        95.83
+                               2014           1        4.17            24       100.00
+
+                                                                        Cumulative    Cumulative
+                       Sport                   Frequency     Percent     Frequency      Percent
+                       -------------------------------------------------------------------------
+                       Cross Country Skiing           3       12.50             3        12.50
+                       Swimming                       3       12.50             6        25.00
+                       Alpine Skiing                  2        8.33             8        33.33
+                       Gymnastics                     2        8.33            10        41.67
+                       Handball                       2        8.33            12        50.00
+                       Ice Hockey                     2        8.33            14        58.33
+                       Speed Skating                  2        8.33            16        66.67
+                       Athletics                      1        4.17            17        70.83
+                       Badminton                      1        4.17            18        75.00
+                       Basketball                     1        4.17            19        79.17
+                       Biathlon                       1        4.17            20        83.33
+                       Football                       1        4.17            21        87.50
+                       Judo                           1        4.17            22        91.67
+                       Sailing                        1        4.17            23        95.83
+                       Tug-Of-War                     1        4.17            24       100.00
+
+                                                                 Cumulative    Cumulative
+                              Medal     Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              Bronze           4       50.00             4        50.00
+                              Gold             4       50.00             8       100.00
+
+                                                 Frequency Missing = 16
+
+                         Frequency Procedure on Team from which the Athletes are participating                         3
+                                                                                08:08 Wednesday, December 30, 2026
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                          Team              Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Finland                 11       45.83            11        45.83
+                          Norway                   4       16.67            15        62.50
+                          Netherlands              3       12.50            18        75.00
+                          China                    2        8.33            20        83.33
+                          United States            2        8.33            22        91.67
+                          Denmark                  1        4.17            23        95.83
+                          Denmark/Sweden           1        4.17            24       100.00

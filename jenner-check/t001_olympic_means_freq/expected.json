@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-30T08:08:15.865002Z",
+  "_captured_run_id": "r_d560ce015d824d079351fb89c54d382c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set MYSASLIB.ATHLETE_EVENTS has 24 observations and 15 variables.",
+    "NOTE: PROCEDURE MEANS used (Total process time):",
+    "NOTE: PROCEDURE FREQ used (Total process time):",
+    "NOTE: There were 24 observations read from the data set MYSASLIB.ATHLETE_EVENTS."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
